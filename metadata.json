@@ -1,0 +1,6 @@
+{
+  "name": "Sentinela Escolar — Alerta Precoce de Evasão",
+  "description": "Sistema de alerta precoce e proteção social para prevenção da evasão escolar em escolas públicas brasileiras com microdados INEP, Random Forest e automação via Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
